@@ -7,9 +7,35 @@
 
 注：这里维护操作系统课通知信息。这里发布的通知会在第一时间转发到荷塘雨课堂和课程微信群OS2025A-students，并在此维护后续的信息更新。
 
-## 20261224-综合实验口试安排
+### 20261224-综合实验口试安排
 
 现安排操作系统课的综合实验口试，时间是27号上午9点50分开始，有可能会持续到下午，地点是百川楼1124会议室。请相关同学预留时间，并在课程群中接龙回复确认。如果有同学的安排有冲突，请于周五（25号）前联络老师或助教。
+
+## 第一组
+
+时间：27号（周日）上午9点50分；地点：百川楼1124会议室；
+
+1. 马志恒 基于 ArceOS 块运行时的有界异步批量 I/O 与流水窗口控制 [https://git.tsinghua.edu.cn/os-lab/2026a/students/labs-2023010887/-/commit/cbfdf9a378d1](https://git.tsinghua.edu.cn/os-lab/2026a/students/labs-2023010887/-/commit/cbfdf9a378d1)
+2. 尹涵 [ArceOS 定时事件管理机制优化](https://github.com/hanyyyin/arceos-timer-lab)
+3. 张怀沙 [ArceOS 的 timer_list 组件语义明确与性能优化](https://github.com/zesty-fox/timer_list/blob/main/docs/report.md)
+4. 傅嘉齐 [ArceOS 的稀疏 RAM Disk 设计与实现](https://github.com/fujiaqi006/axdriver_crates/blob/main/axdriver_block/REPORT.md)
+5. 李春进 [axfs_ramfs内存文件系统组件复现测试与稀疏文件按需分配及空间回收优化](https://github.com/ChunjinLi426/axfs_crates/blob/main/reports/final.md)
+6. 景亿 [StarryOS 管道并发写入与阻塞行为的分析与改进](https://github.com/Yii-Jing/StarryOS/blob/pipe-lab/reports/lab-report.md)
+7. 郑光琹 [基于 ArceOS 的任务调度组件分析与调度算法实验](https://github.com/kcsgns/axsched/blob/main/docs/report.md)
+8. 李振洋 [ArceOS 的 axtask 任务管理组件](https://github.com/li0201/arceos/blob/main/doc/axtask.md)
+9. 王梓杉 [axallocator内存分配组件TLSF 原始论文算法复现测试与优化](https://github.com/newbiewzs/rlsf/blob/optimization/docs/rlsf.md)
+10. 李俊展 [ax_slab_allocator 面向 no_std 系统的内存分配器修复 bug、性能测试与优化](https://github.com/renamoe/ax_slab_allocator)
+11. 刘建行 [改进 starry os 使得zcode能够在上面运行](https://github.com/Iam1789/lab_6/blob/main/report/report.md)
+
+## 第二组
+
+时间：29号（周二）上午9点50分；地点：百川楼1122会议室；
+
+1. 常钫铭 [StarryOS Job Control：完善前后台进程的控制终端访问管理](https://github.com/DarkSpark24/tgoskits/blob/course/tty-job-control/os/StarryOS/docs/report.md)
+2. 李布 ArceOS的axtask任务切换与有界管道的阻塞读写
+1. 胡丹阳 ArceOS axfs 文件读取轨迹采集与热点访问模板生成 [https://github.com/HPZ07-end/arceos-axfs-trace](https://github.com/HPZ07-end/arceos-axfs-trace) 181c07a291f904425722723c676950c73ccb734e
+2. 应弈劼 StarryOS匿名管道的过载统计 [https://github.com/YijieYing/tgoskits](https://github.com/YijieYing/tgoskits) 7dfed7572c387e28659e93f85aa6de70f0a4904f
+3. 韩济成 K3异构DAG计算图执行系统 [https://github.com/hanjc24/k3x-HERA](https://github.com/hanjc24/k3x-HERA) bf40028
 
 ### 20261109-操作系统课实验“第三章：任务管理”口试通知
 
